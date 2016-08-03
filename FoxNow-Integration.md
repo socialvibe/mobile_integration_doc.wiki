@@ -25,18 +25,17 @@ Include the volley module by editing the `settings.gradle` file to include `:vol
 
 ![include-volley](https://github.com/socialvibe/mobile_integration_doc/blob/wiki-assets/foxnow/foxnow-integration-add-volley.jpg?raw=true)
 
-Edit `bundle.gradle` under the folder `app` to also compile volley.
-
-![compile-volley](https://github.com/socialvibe/mobile_integration_doc/blob/wiki-assets/foxnow/foxnow-integration-compile-volley.jpg?raw=true)
-
-
 ## Step 4:
 
-Add FWTruexRenderer as a dependency of the app.
+Add Volley and FWTruexRenderer as a dependency of the app.
 
 **Build** > **Edit Libraries and Dependencies**
 
 ![dependency](https://github.com/socialvibe/mobile_integration_doc/blob/wiki-assets/foxnow/foxnow-integration-edit-dependencies.jpg?raw=true)
+
+![app-dependency](https://github.com/socialvibe/mobile_integration_doc/blob/wiki-assets/foxnow/foxnow-integration-module-dep.jpg?raw=true)
+
+![dependency-selection](https://github.com/socialvibe/mobile_integration_doc/blob/wiki-assets/foxnow/foxnow-integration-module-selection.jpg?raw=true)
 
 
 ## Step 5:
