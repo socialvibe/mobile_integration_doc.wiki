@@ -20,7 +20,7 @@ Add the library to the project.
 
 The extension also requires [volley][volley].
 
-Run `git clone https://android.googlesource.com/platform/frameworks/volley`.
+Run `git clone https://android.googlesource.com/platform/frameworks/volley` under the FOXNOW directory.
 Include the volley module by editing the `settings.gradle` file to include `:volley`.
 
 ![include-volley](https://github.com/socialvibe/mobile_integration_doc/blob/wiki-assets/foxnow/foxnow-integration-add-volley.jpg?raw=true)
