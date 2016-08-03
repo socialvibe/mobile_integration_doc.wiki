@@ -46,7 +46,7 @@ Register the FWTXExtension
 
 ```java
 import tv.freewheel.extension.ExtensionManager;
-import com.truex.com.freewheel.extensions.TruexExtension;
+import com.truex.freewheel.extensions.TruexExtension;
 ```
 
 ```java
