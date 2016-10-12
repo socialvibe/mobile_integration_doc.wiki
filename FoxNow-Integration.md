@@ -42,7 +42,7 @@ Add Volley and FWTruexRenderer as a dependency of the app.
 
 Register the FWTXExtension
 
-> app/java/com.fox.now/exoplayer/CrouchingAdHelper.java
+> In your video player...
 
 ```java
 import tv.freewheel.extension.ExtensionManager;
