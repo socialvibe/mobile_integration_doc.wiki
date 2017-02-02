@@ -1,7 +1,7 @@
-FWTX Integration for FoxNow Android
+FWTX Integration for Android
 ===================================
 
-The following are step-by-step instructions for integrating Truex Engagements into the FoxNow Android app via FreeWheel.
+The following are step-by-step instructions for integrating Truex Engagements into an Android app via FreeWheel.
 
 ## Step 1:
 Download the latest [FWTXRenderer library][fwtx].
@@ -20,14 +20,18 @@ Add the library to the project.
 
 The extension also requires [volley][volley].
 
-Run `git clone https://android.googlesource.com/platform/frameworks/volley` under the FOXNOW directory.
-Include the volley module by editing the `settings.gradle` file to include `:volley`.
+The easiest way to include volley is via a new entry under dependencies in the app's `build.gradle`.
 
-![include-volley](https://github.com/socialvibe/mobile_integration_doc/blob/wiki-assets/foxnow/foxnow-integration-add-volley.jpg?raw=true)
+```
+dependencies {
+    ...
+    compile 'com.android.volley:volley:1.0.0'
+}
+```
 
 ## Step 4:
 
-Add Volley and FWTruexRenderer as a dependency of the app.
+Also add the FWTruexRenderer as a dependency of the app.
 
 **Build** > **Edit Libraries and Dependencies**
 
