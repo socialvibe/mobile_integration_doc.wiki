@@ -62,5 +62,5 @@ private void init(Activity activity, String providerId) {
 }
 ```
 
-[fwtx]: https://github.com/socialvibe/mobile_integration_doc/releases/download/v2.0.6/FWTruexRenderer.aar
+[fwtx]: https://github.com/socialvibe/mobile_integration_doc/releases/download/v2.0.11/FWTruexRenderer.aar
 [volley]: https://android.googlesource.com/platform/frameworks/volley
